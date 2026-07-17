@@ -45,44 +45,8 @@ img { max-width: 100%; }
 
 .wrap { max-width: 1040px; margin: 0 auto; padding: 0 52px; }
 
-/* nav */
-.nav {
-  position: sticky;
-  top: 0;
-  z-index: 20;
-  background: rgba(251,249,243,0.9);
-  backdrop-filter: blur(8px);
-  border-bottom: 1px solid var(--border-soft);
-}
-.nav .wrap {
-  padding: 16px 52px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  flex-wrap: wrap;
-}
-.nav-brand { display: flex; align-items: center; gap: 8px; }
-.nav-brand span {
-  font-family: var(--font-display);
-  font-size: 16px;
-  letter-spacing: -0.02em;
-  font-weight: 600;
-  color: var(--ink);
-}
-.nav-links { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
-.nav-links a {
-  text-decoration: none;
-  padding: 10px 18px;
-  border-radius: 999px;
-  font-family: var(--font-display);
-  font-size: 15px;
-  color: var(--grey-70);
-  transition: background-color 0.15s ease, color 0.15s ease;
-}
-.nav-links a:hover { background: var(--grey-05); color: var(--ink); }
-
-/* hero */
+/* hero (dark band) */
+.hero-band { background: var(--forest); }
 .hero { padding: 96px 52px 64px; }
 .hero h1 {
   font-family: var(--font-display);
@@ -91,13 +55,13 @@ img { max-width: 100%; }
   line-height: 64px;
   letter-spacing: -0.03em;
   margin: 0 0 12px;
-  color: var(--ink);
+  color: #fff;
 }
 .hero .role {
   font-family: var(--font-display);
   font-size: 24px;
   line-height: 32px;
-  color: var(--grey-70);
+  color: var(--grey-30);
   margin: 0 0 24px;
   font-weight: 500;
 }
@@ -106,12 +70,12 @@ img { max-width: 100%; }
   font-size: 18px;
   line-height: 28px;
   letter-spacing: -0.02em;
-  color: var(--ink-soft);
+  color: rgba(255,255,255,0.88);
   margin: 0 0 32px;
 }
 .hero .cta-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
 
-/* buttons (Kenna design system Button component, primary/secondary medium) */
+/* buttons (Kenna design system Button component, medium size) */
 .btn {
   display: inline-flex;
   width: fit-content;
@@ -128,26 +92,33 @@ img { max-width: 100%; }
   white-space: nowrap;
   transition: opacity 0.15s ease, background-color 0.15s ease;
 }
-.btn-primary { background: var(--ink); color: #fff; }
-.btn-primary:hover { opacity: 0.9; color: #fff; }
-.btn-secondary { box-shadow: 0 0 0 1px var(--ink); color: var(--ink); }
-.btn-secondary:hover { background: var(--grey-05); color: var(--ink); }
+.btn-email { background: var(--sand); color: var(--ink); }
+.btn-email:hover { opacity: 0.9; color: var(--ink); }
+.btn-linkedin { box-shadow: 0 0 0 1px #fff; color: #fff; }
+.btn-linkedin:hover { background: rgba(255,255,255,0.08); color: #fff; }
 
-/* token band */
-.token-band { border-top: 1px solid var(--border-soft); border-bottom: 1px solid var(--border-soft); padding: 48px 0; background: var(--forest); }
-.token-band .caption { font-family: var(--font-body); font-size: 13px; color: var(--grey-30); margin: 0 0 24px; }
-.token-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 20px; }
-.token { display: flex; align-items: center; gap: 10px; }
-.token .swatch { width: 28px; height: 28px; border-radius: 4px; flex-shrink: 0; }
-.token .swatch.font-swatch {
-  display: flex; align-items: center; justify-content: center;
-  font-weight: 700; font-size: 14px;
+/* day-to-day work intro */
+.work-intro { padding: 64px 0 32px; }
+.work-intro .eyebrow {
+  font-family: var(--font-display);
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin: 0 0 8px;
 }
-.token .label-name { font-size: 12px; color: var(--cream); }
-.token .label-val { font-size: 11px; color: var(--grey-30); }
+.work-intro h2 {
+  font-family: var(--font-display);
+  font-size: 36px;
+  line-height: 44px;
+  letter-spacing: -0.03em;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0 0 28px;
+}
+.skills-inline { margin-top: 48px; }
 
 /* skills */
-.skills-section { padding: 64px 0 32px; }
 .section-label {
   font-family: var(--font-display);
   font-size: 13px;
@@ -229,7 +200,7 @@ img { max-width: 100%; }
 .exp-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: 8px; }
 .exp-title { font-family: var(--font-display); font-size: 18px; font-weight: 600; color: #fff; margin: 0; }
 .exp-title .org { color: rgba(255,255,255,0.55); font-weight: 500; }
-.exp-dates { font-family: var(--font-body); font-size: 13px; color: var(--link-blue); white-space: nowrap; margin: 0; }
+.exp-dates { font-family: var(--font-body); font-size: 13px; color: #4B8FFF; white-space: nowrap; margin: 0; }
 .exp-entry ul { margin: 8px 0 0; padding-left: 20px; list-style: disc; }
 .exp-entry li { font-size: 15px; line-height: 23px; color: rgba(255,255,255,0.88); margin-bottom: 8px; max-width: 68ch; }
 .exp-clients { font-family: var(--font-body); font-size: 13px; color: rgba(255,255,255,0.55); margin-top: 12px; max-width: 68ch; }
@@ -237,8 +208,7 @@ img { max-width: 100%; }
 .education .degree { font-family: var(--font-display); font-weight: 600; font-size: 15px; color: #fff; margin: 0; }
 .education .years { font-family: var(--font-body); font-size: 13px; color: rgba(255,255,255,0.55); margin: 4px 0 0; }
 
-/* selected work */
-.work-note { font-family: var(--font-body); font-size: 13px; color: var(--grey-45); margin-top: 20px; }
+/* work cards (day-to-day work grid) */
 .work-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
 .work-card {
   text-decoration: none;
@@ -267,27 +237,7 @@ img { max-width: 100%; }
 }
 .work-card p { margin: 8px 0 0; font-size: 14px; line-height: 20px; color: var(--grey-30); }
 
-/* footer */
-.site-footer { padding: 64px 52px 96px; }
-.footer-card {
-  max-width: 1040px;
-  margin: 0 auto;
-  background: var(--ink);
-  border-radius: 20px;
-  padding: 40px 44px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 16px;
-}
-.footer-brand { display: flex; align-items: center; gap: 8px; }
-.footer-brand span { font-family: var(--font-display); font-size: 16px; color: #fff; letter-spacing: -0.02em; }
-.footer-note { font-family: var(--font-body); font-size: 13px; color: var(--grey-30); }
-
 @media (max-width: 640px) {
-  .hero, .nav .wrap, .wrap { padding-left: 24px; padding-right: 24px; }
+  .hero, .wrap { padding-left: 24px; padding-right: 24px; }
   .hero h1 { font-size: 40px; line-height: 46px; }
-  .site-footer { padding: 48px 24px 72px; }
-  .footer-card { padding: 32px 28px; }
 }
