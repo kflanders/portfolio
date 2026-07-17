@@ -107,7 +107,7 @@ img { max-width: 100%; }
   color: var(--teal);
   margin: 0 0 8px;
 }
-.work-intro h2 {
+.work-intro-title {
   font-family: var(--font-display);
   font-size: 36px;
   line-height: 44px;
