@@ -153,7 +153,7 @@ img { max-width: 100%; }
 
 /* numbered modules */
 .module { padding: 96px 0; border-top: 1px solid var(--border-soft); }
-.module:first-of-type { padding: 48px 0 96px; }
+.module--first { padding: 48px 0 96px; border-top: none; }
 .module .eyebrow {
   font-family: var(--font-display);
   font-size: 13px;
